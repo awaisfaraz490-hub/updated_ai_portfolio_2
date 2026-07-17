@@ -68,8 +68,8 @@ Working on AI-based projects and machine learning applications.
 
 ## 📫 Connect With Me
 
-- GitHub: [Your GitHub Link]
-- LinkedIn: [Your LinkedIn Link]
+- GitHub: awaisfaraz490
+- LinkedIn: awaisfaraz490@gmail.com
 
 ---
 
